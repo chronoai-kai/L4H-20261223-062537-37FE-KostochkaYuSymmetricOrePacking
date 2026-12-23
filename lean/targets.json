@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-062537-37FE-KostochkaYuSymmetricOrePacking",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b954d41a5691ffe54717c13f32eaeb688871edb1e5092475ffb662b414d0504f",
+      "source": {
+        "revision": "ae5c2451666995de1225c7fb3b7ad403eb32f5d0",
+        "path": "README.md",
+        "sha256": "06e636968b3494423847f03606c228e517f8c2c6a9255a414e6c2b63b18d2d55",
+        "authors": [
+          "A. V. Kostochka",
+          "G. Yu"
+        ],
+        "locator": "Open Problem Garden 48232, Last paragraph before Bibliography, [KY2]",
+        "prior_credit": "Alexandr Kostochka and Gexin Yu state this precise threshold in Conjecture 1 on page 420 of the paper labelled KY1. The Garden points to KY2, whose printed normalization differs. The survey confirms the threshold."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G_1,G_2$ be graphs of order $n$. Write $\\Theta(G)=\\Delta(L(G))+2$, where $L(G)$ is the line graph. If $\\Theta(G_1)\\Theta(G_2)<2n$, must there be a bijection from $V(G_1)$ to $V(G_2)$ sending every edge of $G_1$ to a nonedge of $G_2$?",
+          "title": "Kostochka and Yu’s packing question for two Ore degrees",
+          "value": "Both factors use endpoint sums. This tests a symmetric condition beyond the theorem using one maximum degree."
+        },
+        "zh": {
+          "statement": "设 $G_1,G_2$ 均为 $n$ 阶图。记 $L(G)$ 为线图，令 $\\Theta(G)=\\Delta(L(G))+2$。若 $\\Theta(G_1)\\Theta(G_2)<2n$，是否必有从 $V(G_1)$ 到 $V(G_2)$ 的双射，把 $G_1$ 的每条边映成 $G_2$ 的非边？",
+          "title": "Kostochka 与 Yu 关于两个 Ore 度的图打包猜想",
+          "value": "两项因子都取边两端度数和的最大值。已知的混合条件只在一张图上使用该量。"
+        }
+      }
+    }
+  }
 }
