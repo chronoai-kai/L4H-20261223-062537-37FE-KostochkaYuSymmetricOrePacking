@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Equality at twice the order is excluded; for edgeless graphs the selected line-graph expression gives two, and any pair with an edgeless graph packs trivially.",
+      "clause": "order",
+      "conclusion": "A packing permutation must exist whenever that strict product premise holds.",
+      "definitions": "The common vertex type supplies equal positive finite graph orders. For each graph the Ore quantity is the maximum degree of its line graph plus two. When an edge exists this equals the maximum sum of endpoint degrees. Packing is a vertex bijection sending every first-graph edge to a second-graph nonedge.",
+      "dependencies": "The independently opened Kostochka-Yu article states exactly this as Conjecture 1 on page 420 immediately after Theorem 4. The survey Conjecture 2.6 confirms the symmetric strict threshold. Kim and Liu treat a different asymmetric Ore conjecture.",
+      "hypotheses": "The product of the two Ore quantities is strictly less than twice the order of the graphs. The condition is symmetric in the two input graphs.",
+      "nonvacuity": "Two edgeless graphs on three vertices meet the strict premise and the identity bijection works. The condition is not limited to the earlier asymmetric theorem.",
+      "quantifiers": "All finite nonempty vertex types and both simple graphs are included, with no matching, regularity or graph-size restriction other than the stated degree product.",
+      "scope_and_credit": "The source clearly credits Alexandr Kostochka and Gexin Yu for the conjecture. The original-conjecture reference is the precise 2007 passage, retaining the actual source quantity and threshold.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality at twice the order is excluded; for edgeless graphs the selected line-graph expression gives two, and any pair with an edgeless graph packs trivially.",
+      "clause": "theta",
+      "conclusion": "A packing permutation must exist whenever that strict product premise holds.",
+      "definitions": "Both graphs use the same line graph maximum-degree expression plus two. For each graph the Ore quantity is the maximum degree of its line graph plus two. When an edge exists this equals the maximum sum of endpoint degrees. Packing is a vertex bijection sending every first-graph edge to a second-graph nonedge.",
+      "dependencies": "The independently opened Kostochka-Yu article states exactly this as Conjecture 1 on page 420 immediately after Theorem 4. The survey Conjecture 2.6 confirms the symmetric strict threshold. Kim and Liu treat a different asymmetric Ore conjecture.",
+      "hypotheses": "The product of the two Ore quantities is strictly less than twice the order of the graphs. The condition is symmetric in the two input graphs.",
+      "nonvacuity": "Two edgeless graphs on three vertices meet the strict premise and the identity bijection works. The condition is not limited to the earlier asymmetric theorem.",
+      "quantifiers": "All finite nonempty vertex types and both simple graphs are included, with no matching, regularity or graph-size restriction other than the stated degree product.",
+      "scope_and_credit": "The source clearly credits Alexandr Kostochka and Gexin Yu for the conjecture. The original-conjecture reference is the precise 2007 passage, retaining the actual source quantity and threshold.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality at twice the order is excluded; for edgeless graphs the selected line-graph expression gives two, and any pair with an edgeless graph packs trivially.",
+      "clause": "product",
+      "conclusion": "A packing permutation must exist whenever that strict product premise holds.",
+      "definitions": "The two Ore quantities are multiplied, with neither factor replaced by the original maximum degree. For each graph the Ore quantity is the maximum degree of its line graph plus two. When an edge exists this equals the maximum sum of endpoint degrees. Packing is a vertex bijection sending every first-graph edge to a second-graph nonedge.",
+      "dependencies": "The independently opened Kostochka-Yu article states exactly this as Conjecture 1 on page 420 immediately after Theorem 4. The survey Conjecture 2.6 confirms the symmetric strict threshold. Kim and Liu treat a different asymmetric Ore conjecture.",
+      "hypotheses": "The product of the two Ore quantities is strictly less than twice the order of the graphs. The condition is symmetric in the two input graphs.",
+      "nonvacuity": "Two edgeless graphs on three vertices meet the strict premise and the identity bijection works. The condition is not limited to the earlier asymmetric theorem.",
+      "quantifiers": "All finite nonempty vertex types and both simple graphs are included, with no matching, regularity or graph-size restriction other than the stated degree product.",
+      "scope_and_credit": "The source clearly credits Alexandr Kostochka and Gexin Yu for the conjecture. The original-conjecture reference is the precise 2007 passage, retaining the actual source quantity and threshold.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality at twice the order is excluded; for edgeless graphs the selected line-graph expression gives two, and any pair with an edgeless graph packs trivially.",
+      "clause": "bound",
+      "conclusion": "A packing permutation must exist whenever that strict product premise holds.",
+      "definitions": "The inequality is strictly less than twice the order, excluding the boundary equality. For each graph the Ore quantity is the maximum degree of its line graph plus two. When an edge exists this equals the maximum sum of endpoint degrees. Packing is a vertex bijection sending every first-graph edge to a second-graph nonedge.",
+      "dependencies": "The independently opened Kostochka-Yu article states exactly this as Conjecture 1 on page 420 immediately after Theorem 4. The survey Conjecture 2.6 confirms the symmetric strict threshold. Kim and Liu treat a different asymmetric Ore conjecture.",
+      "hypotheses": "The product of the two Ore quantities is strictly less than twice the order of the graphs. The condition is symmetric in the two input graphs.",
+      "nonvacuity": "Two edgeless graphs on three vertices meet the strict premise and the identity bijection works. The condition is not limited to the earlier asymmetric theorem.",
+      "quantifiers": "All finite nonempty vertex types and both simple graphs are included, with no matching, regularity or graph-size restriction other than the stated degree product.",
+      "scope_and_credit": "The source clearly credits Alexandr Kostochka and Gexin Yu for the conjecture. The original-conjecture reference is the precise 2007 passage, retaining the actual source quantity and threshold.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality at twice the order is excluded; for edgeless graphs the selected line-graph expression gives two, and any pair with an edgeless graph packs trivially.",
+      "clause": "bijection",
+      "conclusion": "A packing permutation must exist whenever that strict product premise holds.",
+      "definitions": "The witness is a vertex equivalence of the common finite set. For each graph the Ore quantity is the maximum degree of its line graph plus two. When an edge exists this equals the maximum sum of endpoint degrees. Packing is a vertex bijection sending every first-graph edge to a second-graph nonedge.",
+      "dependencies": "The independently opened Kostochka-Yu article states exactly this as Conjecture 1 on page 420 immediately after Theorem 4. The survey Conjecture 2.6 confirms the symmetric strict threshold. Kim and Liu treat a different asymmetric Ore conjecture.",
+      "hypotheses": "The product of the two Ore quantities is strictly less than twice the order of the graphs. The condition is symmetric in the two input graphs.",
+      "nonvacuity": "Two edgeless graphs on three vertices meet the strict premise and the identity bijection works. The condition is not limited to the earlier asymmetric theorem.",
+      "quantifiers": "All finite nonempty vertex types and both simple graphs are included, with no matching, regularity or graph-size restriction other than the stated degree product.",
+      "scope_and_credit": "The source clearly credits Alexandr Kostochka and Gexin Yu for the conjecture. The original-conjecture reference is the precise 2007 passage, retaining the actual source quantity and threshold.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality at twice the order is excluded; for edgeless graphs the selected line-graph expression gives two, and any pair with an edgeless graph packs trivially.",
+      "clause": "disjoint",
+      "conclusion": "A packing permutation must exist whenever that strict product premise holds.",
+      "definitions": "It must send every edge of the first graph to a nonedge of the second. For each graph the Ore quantity is the maximum degree of its line graph plus two. When an edge exists this equals the maximum sum of endpoint degrees. Packing is a vertex bijection sending every first-graph edge to a second-graph nonedge.",
+      "dependencies": "The independently opened Kostochka-Yu article states exactly this as Conjecture 1 on page 420 immediately after Theorem 4. The survey Conjecture 2.6 confirms the symmetric strict threshold. Kim and Liu treat a different asymmetric Ore conjecture.",
+      "hypotheses": "The product of the two Ore quantities is strictly less than twice the order of the graphs. The condition is symmetric in the two input graphs.",
+      "nonvacuity": "Two edgeless graphs on three vertices meet the strict premise and the identity bijection works. The condition is not limited to the earlier asymmetric theorem.",
+      "quantifiers": "All finite nonempty vertex types and both simple graphs are included, with no matching, regularity or graph-size restriction other than the stated degree product.",
+      "scope_and_credit": "The source clearly credits Alexandr Kostochka and Gexin Yu for the conjecture. The original-conjecture reference is the precise 2007 passage, retaining the actual source quantity and threshold.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "042a11d94786605ec936cf6b35f070ec75df57e95141c859a00c840a36a523c2",
+  "repository": "lean4human/L4H-20261223-062537-37FE-KostochkaYuSymmetricOrePacking",
+  "reviewer_operation": "site-review-YWx_CYsOCeEEPstElTW2nLsk_Y6X4dXtZSVdD6B9DZo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All finite nonempty vertex types and both simple graphs are included, with no matching, regularity or graph-size restriction other than the stated degree product. For each graph the Ore quantity is the maximum degree of its line graph plus two. When an edge exists this equals the maximum sum of endpoint degrees. Packing is a vertex bijection sending every first-graph edge to a second-graph nonedge. The product of the two Ore quantities is strictly less than twice the order of the graphs. The condition is symmetric in the two input graphs. A packing permutation must exist whenever that strict product premise holds. The source clearly credits Alexandr Kostochka and Gexin Yu for the conjecture. The original-conjecture reference is the precise 2007 passage, retaining the actual source quantity and threshold.",
+  "source_digest": "06e636968b3494423847f03606c228e517f8c2c6a9255a414e6c2b63b18d2d55",
+  "target_id": "proposition"
+}
