@@ -1,0 +1,106 @@
+{
+  "clauses": [
+    {
+      "excerpt": "$ n $-vertex graphs",
+      "id": "order",
+      "lean_fragment": "[Fintype V] [Nonempty V] (G H : SimpleGraph V)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\Theta(G_1)",
+      "id": "theta",
+      "lean_fragment": "G.lineGraph.maxDegree + 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "\\Theta(G_1) \\Theta(G_2)",
+      "id": "product",
+      "lean_fragment": "gardenOreDegree G * gardenOreDegree H",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "< 2n",
+      "id": "bound",
+      "lean_fragment": "< 2 * Fintype.card V",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "pack",
+      "id": "bijection",
+      "lean_fragment": "∃ f : V ≃ V",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ G_1 $ and $ G_2 $ pack",
+      "id": "disjoint",
+      "lean_fragment": "∀ u v : V, G.Adj u v → ¬ H.Adj (f u) (f v)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-ae5c2451666995de1225c7fb3b7ad403eb32f5d0",
+  "reading": {
+    "en": {
+      "contribution": "Both factors use endpoint sums. This tests a symmetric condition beyond the theorem using one maximum degree.",
+      "credit": "Alexandr Kostochka and Gexin Yu state this precise threshold in Conjecture 1 on page 420 of the paper labelled KY1. The Garden points to KY2, whose printed normalization differs. The survey confirms the threshold.",
+      "motivation": "Can the largest degree sums on edges in both graphs guarantee that their edges can be separated?",
+      "statement": "Let $G_1,G_2$ be graphs of order $n$. Write $\\Theta(G)=\\Delta(L(G))+2$, where $L(G)$ is the line graph. If $\\Theta(G_1)\\Theta(G_2)<2n$, must there be a bijection from $V(G_1)$ to $V(G_2)$ sending every edge of $G_1$ to a nonedge of $G_2$?",
+      "title": "Kostochka and Yu’s packing question for two Ore degrees"
+    },
+    "zh": {
+      "contribution": "两项因子都取边两端度数和的最大值。已知的混合条件只在一张图上使用该量。",
+      "credit": "Alexandr Kostochka 与 Gexin Yu 在原帖标作 KY1 的论文第 420 页猜想 1 中给出这一界。原帖所引 KY2 的印刷版本采用另一归一化，综述也确认了这里的界。",
+      "motivation": "只限制两张图各自的最大边端度数和，能否保证两图可以打包？",
+      "statement": "设 $G_1,G_2$ 均为 $n$ 阶图。记 $L(G)$ 为线图，令 $\\Theta(G)=\\Delta(L(G))+2$。若 $\\Theta(G_1)\\Theta(G_2)<2n$，是否必有从 $V(G_1)$ 到 $V(G_2)$ 的双射，把 $G_1$ 的每条边映成 $G_2$ 的非边？",
+      "title": "Kostochka 与 Yu 关于两个 Ore 度的图打包猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261223-062537-37FE-KostochkaYuSymmetricOrePacking",
+  "review_scope": {
+    "boundary_cases": "Equality at twice the order is excluded. The line graph convention also assigns a value when there are no edges.",
+    "correspondence": {
+      "conclusion": "One permutation must send every edge to a nonedge of the second graph.",
+      "correspondence": "Identify each vertex set with the same finite type using a labeling. A bijection between the original sets then becomes a permutation. Decidable adjacency is available on finite graphs. The order is the cardinality of the shared type.",
+      "definitions": "Both graphs are finite, simple and undirected with the same positive order $n$. The maximum degree $\\Delta$ of an edgeless graph is zero. The line graph $L(G)$ has the edges of $G$ as vertices, with distinct edges adjacent exactly when they meet. Put $\\Theta(G)=\\Delta(L(G))+2$. When $G$ has an edge this equals the largest sum of degrees at the ends of an edge.",
+      "hypotheses": "Multiply the two line graph maximum degrees after increasing each by two. The product must be strictly below twice the order.",
+      "reviewer": "site-review-YWx_CYsOCeEEPstElTW2nLsk_Y6X4dXtZSVdD6B9DZo",
+      "scope": "Equality at twice the order is excluded. The line graph convention also assigns a value when there are no edges.",
+      "source_statement": "Let $G_1,G_2$ be graphs of order $n$. Write $\\Theta(G)=\\Delta(L(G))+2$, where $L(G)$ is the line graph. If $\\Theta(G_1)\\Theta(G_2)<2n$, must there be a bijection from $V(G_1)$ to $V(G_2)$ sending every edge of $G_1$ to a nonedge of $G_2$?"
+    },
+    "dependencies": "Finite simple graphs, finite sets, adjacency and vertex permutations. The Ore degree uses the line graph. Clique size in an exception is checked by cardinality.",
+    "domains": "Pairs of finite simple undirected graphs of the same positive order.",
+    "nonvacuity": "Two perfect matchings on four vertices give product four, below eight.",
+    "preparer": "site-publication-ae5c2451666995de1225c7fb3b7ad403eb32f5d0",
+    "reviewer": "site-review-YWx_CYsOCeEEPstElTW2nLsk_Y6X4dXtZSVdD6B9DZo",
+    "source_sha256": "06e636968b3494423847f03606c228e517f8c2c6a9255a414e6c2b63b18d2d55",
+    "target_digest": "b954d41a5691ffe54717c13f32eaeb688871edb1e5092475ffb662b414d0504f"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "A. V. Kostochka",
+      "G. Yu"
+    ],
+    "locator": "Open Problem Garden 48232, Last paragraph before Bibliography, [KY2]",
+    "path": "README.md",
+    "prior_credit": "Alexandr Kostochka and Gexin Yu state this precise threshold in Conjecture 1 on page 420 of the paper labelled KY1. The Garden points to KY2, whose printed normalization differs. The survey confirms the threshold.",
+    "revision": "ae5c2451666995de1225c7fb3b7ad403eb32f5d0",
+    "sha256": "06e636968b3494423847f03606c228e517f8c2c6a9255a414e6c2b63b18d2d55"
+  },
+  "source_digest": "06e636968b3494423847f03606c228e517f8c2c6a9255a414e6c2b63b18d2d55",
+  "sources": {
+    "README.md": {
+      "sha256": "06e636968b3494423847f03606c228e517f8c2c6a9255a414e6c2b63b18d2d55"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Combinatorics.SimpleGraph.Finite\nimport Mathlib.Combinatorics.SimpleGraph.LineGraph\n\nnoncomputable def gardenOreDegree {V : Type} [Fintype V] (G : SimpleGraph V) : ℕ := by\n  classical\n  exact G.lineGraph.maxDegree + 2\n\ndef wishpool_target_prop : Prop :=\n  ∀ (V : Type) [Fintype V] [Nonempty V] (G H : SimpleGraph V),\n    gardenOreDegree G * gardenOreDegree H < 2 * Fintype.card V →\n      ∃ f : V ≃ V, ∀ u v : V, G.Adj u v → ¬ H.Adj (f u) (f v)\n",
+    "state": "preparing",
+    "target_digest": "b954d41a5691ffe54717c13f32eaeb688871edb1e5092475ffb662b414d0504f"
+  },
+  "target_id": "proposition"
+}

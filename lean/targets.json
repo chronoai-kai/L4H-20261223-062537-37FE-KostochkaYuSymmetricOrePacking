@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "b954d41a5691ffe54717c13f32eaeb688871edb1e5092475ffb662b414d0504f",
-      "source": {
-        "revision": "ae5c2451666995de1225c7fb3b7ad403eb32f5d0",
-        "path": "README.md",
-        "sha256": "06e636968b3494423847f03606c228e517f8c2c6a9255a414e6c2b63b18d2d55",
-        "authors": [
-          "A. V. Kostochka",
-          "G. Yu"
-        ],
-        "locator": "Open Problem Garden 48232, Last paragraph before Bibliography, [KY2]",
-        "prior_credit": "Alexandr Kostochka and Gexin Yu state this precise threshold in Conjecture 1 on page 420 of the paper labelled KY1. The Garden points to KY2, whose printed normalization differs. The survey confirms the threshold."
-      },
       "reading": {
         "en": {
           "statement": "Let $G_1,G_2$ be graphs of order $n$. Write $\\Theta(G)=\\Delta(L(G))+2$, where $L(G)$ is the line graph. If $\\Theta(G_1)\\Theta(G_2)<2n$, must there be a bijection from $V(G_1)$ to $V(G_2)$ sending every edge of $G_1$ to a nonedge of $G_2$?",
@@ -36,7 +23,44 @@
           "title": "Kostochka 与 Yu 关于两个 Ore 度的图打包猜想",
           "value": "两项因子都取边两端度数和的最大值。已知的混合条件只在一张图上使用该量。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Equality at twice the order is excluded. The line graph convention also assigns a value when there are no edges.",
+        "correspondence": {
+          "conclusion": "One permutation must send every edge to a nonedge of the second graph.",
+          "correspondence": "Identify each vertex set with the same finite type using a labeling. A bijection between the original sets then becomes a permutation. Decidable adjacency is available on finite graphs. The order is the cardinality of the shared type.",
+          "definitions": "Both graphs are finite, simple and undirected with the same positive order $n$. The maximum degree $\\Delta$ of an edgeless graph is zero. The line graph $L(G)$ has the edges of $G$ as vertices, with distinct edges adjacent exactly when they meet. Put $\\Theta(G)=\\Delta(L(G))+2$. When $G$ has an edge this equals the largest sum of degrees at the ends of an edge.",
+          "hypotheses": "Multiply the two line graph maximum degrees after increasing each by two. The product must be strictly below twice the order.",
+          "reviewer": "site-review-YWx_CYsOCeEEPstElTW2nLsk_Y6X4dXtZSVdD6B9DZo",
+          "scope": "Equality at twice the order is excluded. The line graph convention also assigns a value when there are no edges.",
+          "source_statement": "Let $G_1,G_2$ be graphs of order $n$. Write $\\Theta(G)=\\Delta(L(G))+2$, where $L(G)$ is the line graph. If $\\Theta(G_1)\\Theta(G_2)<2n$, must there be a bijection from $V(G_1)$ to $V(G_2)$ sending every edge of $G_1$ to a nonedge of $G_2$?"
+        },
+        "dependencies": "Finite simple graphs, finite sets, adjacency and vertex permutations. The Ore degree uses the line graph. Clique size in an exception is checked by cardinality.",
+        "domains": "Pairs of finite simple undirected graphs of the same positive order.",
+        "evidence": {
+          "audit_sha256": "84858a1c499868ef2febb776ed2347f08f69080517f12f3a38ec6ec84643693c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "042a11d94786605ec936cf6b35f070ec75df57e95141c859a00c840a36a523c2"
+        },
+        "nonvacuity": "Two perfect matchings on four vertices give product four, below eight.",
+        "preparer": "site-publication-ae5c2451666995de1225c7fb3b7ad403eb32f5d0",
+        "reviewer": "site-review-YWx_CYsOCeEEPstElTW2nLsk_Y6X4dXtZSVdD6B9DZo",
+        "source_sha256": "06e636968b3494423847f03606c228e517f8c2c6a9255a414e6c2b63b18d2d55",
+        "target_digest": "b954d41a5691ffe54717c13f32eaeb688871edb1e5092475ffb662b414d0504f"
+      },
+      "source": {
+        "authors": [
+          "A. V. Kostochka",
+          "G. Yu"
+        ],
+        "locator": "Open Problem Garden 48232, Last paragraph before Bibliography, [KY2]",
+        "path": "README.md",
+        "prior_credit": "Alexandr Kostochka and Gexin Yu state this precise threshold in Conjecture 1 on page 420 of the paper labelled KY1. The Garden points to KY2, whose printed normalization differs. The survey confirms the threshold.",
+        "revision": "ae5c2451666995de1225c7fb3b7ad403eb32f5d0",
+        "sha256": "06e636968b3494423847f03606c228e517f8c2c6a9255a414e6c2b63b18d2d55"
+      },
+      "state": "ready",
+      "target_digest": "b954d41a5691ffe54717c13f32eaeb688871edb1e5092475ffb662b414d0504f"
     }
   }
 }
